@@ -69,12 +69,12 @@ if (!filter_var($data['email'], FILTER_VALIDATE_EMAIL)) {
     exit;
 }
 //echo " - continue1";
-if (!empty($data['phone']) && !preg_match('/^\+?[0-9\s]{6,20}$/', $data['phone'])) {
+/*if (!empty($data['phone']) && !preg_match('/^\+?[0-9\s]{6,20}$/', $data['phone'])) {
     http_response_code(400);
     exit;
-}
+}*/
 //echo " - continue2";
-if (empty($data['firstname']) || empty($data['lastname']) || empty($data['note'])) {
+if (empty($data['firstname']) || empty($data['lastname'])) {
     http_response_code(400);
     exit;
 }
